@@ -106,7 +106,7 @@ body.mode-off{background:#17142B;color:#F4F1FF}
 .pcard{border:1px solid #EADBCF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px}
 .pcard h4{font-size:19px}
 .pcard p{font-size:14px}
-.pcard-wide{flex:2 1 480px;padding:0;overflow:hidden;flex-direction:row;flex-wrap:wrap;gap:0}
+.pcard-wide{flex:1 1 100%;padding:0;overflow:hidden;flex-direction:row;flex-wrap:wrap;gap:0}
 .pcard-body{flex:1 1 280px;min-width:0;padding:28px;display:flex;flex-direction:column;gap:10px}
 .pcard-dark{background:#141414;color:#fff;border-color:#141414}
 .pcard-dark p{color:#E5E5E5}
@@ -324,3 +324,8 @@ main.off-only{font-family:'M PLUS Rounded 1c','Noto Sans JP',sans-serif}
 .mode-on .ph-card{background:#EEF2F8}
 .mode-on .ph-card.missing{border-color:#9FB0CC}
 .mode-on .ph-card.missing::after{color:#13294B}
+
+/* 受賞カードの写真：全体が見えるように4:3で表示 */
+.pcard-wide .ph-card{flex:1 1 280px;aspect-ratio:4/3;min-height:0}
+.pcard-wide .pcard-body{flex:1.3 1 280px}
+@media (max-width:900px){.pcard-wide .ph-card,.pcard-wide .pcard-body{flex-basis:100%}}
