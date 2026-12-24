@@ -436,3 +436,10 @@ body.mode-off{background:#FFFFFF;color:#2B2440}
 .mode-off .ph-travel.missing::after,.mode-off .ph-sketch.missing::after,.mode-off .gallery figcaption{color:#544D66}
 .mode-off .site-footer{background:#2B2440;color:#fff}
 .mode-off .bridge-to-on{background:#fff;border-top:1px solid #EADFEF}
+
+/* Empty photo slots: hidden until the photos are added */
+.no-gallery #gallery,.no-gallery a[href="#gallery"]{display:none}
+.no-gallery #favorites{background:#fff}
+.no-gallery #off-sns{background:#FFF6FA}
+.mode-off .ph-travel.missing{display:none}
+.mode-off .tcard:has(.ph-travel.missing){background:linear-gradient(160deg,#E3F8F0 0%,#F3ECFF 100%);display:flex;align-items:center}

@@ -48,6 +48,9 @@
     }).join("");
   }
 
+  // 作品がまだ無いときは、ギャラリー欄とそこへのリンクを隠す
+  if (typeof GALLERY === "undefined" || !GALLERY.length) document.body.classList.add("no-gallery");
+
   // ---- 連絡先・SNS ----
   function linkButtons(list) {
     return (list || [])

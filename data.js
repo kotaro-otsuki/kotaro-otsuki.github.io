@@ -9,7 +9,7 @@
 
    ■ 模写作品を追加するとき
      画像を images フォルダに入れて、GALLERY に1行書き足してください。
-       { file: "sketch-5.jpg", title: "作品タイトル" },
+       { file: "sketch-1.jpg", title: "作品タイトル" },
 
    ■ SNSを追加・変更するとき
      LINKS（ONモードのお問い合わせ欄）と LINKS_OFF（OFFモードの発信欄）に
@@ -31,11 +31,8 @@ const NEWS = [
   { date: "2025.11", tag: "受賞", text: "「方舟の旅」が法政大学「たまらぼ」2025年度DEMO DAYで最優秀賞を受賞しました。", link: "https://www.hosei.ac.jp/sic/lab/info/article-20251107112743/" },
 ];
 
+/* 空の間は、ギャラリー欄とメニューのリンクが自動で隠れます */
 const GALLERY = [
-  { file: "sketch-1.jpg", title: "模写作品 1" },
-  { file: "sketch-2.jpg", title: "模写作品 2" },
-  { file: "sketch-3.jpg", title: "模写作品 3" },
-  { file: "sketch-4.jpg", title: "模写作品 4" },
 ];
 
 /* お問い合わせ用のメールアドレス（決まったら "" の中に入れてください） */
