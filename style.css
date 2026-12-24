@@ -396,3 +396,43 @@ main.off-only{font-family:'M PLUS Rounded 1c','Noto Sans JP',sans-serif}
 .mode-on .sec-orange{background:#13294B}
 .mode-on .contact-mail,.mode-on .contact-sns a:hover{color:#13294B}
 .mode-on .sec-head.light h2::after{background:#F08A4B}
+
+/* ===== OFF DESIGN A: BRIGHT PASTEL (OFF mode only) =====
+   White and pale pink base, pink #B8326F and purple #6B46B8 accents. */
+.mode-off .ocard p,.mode-off .tcard p,.mode-off .best5,.mode-off .olinks-list{font-size:16px;line-height:1.85}
+.mode-off .omuted{font-size:16px}
+.mode-off .pilgrim-note{font-size:14.5px;line-height:1.75}
+.mode-off .ochips.trips span{font-size:14px}
+.mode-off .nav{font-size:15px}
+
+body.mode-off{background:#FFFFFF;color:#2B2440}
+.mode-off .site-header{background:#fff;border-bottom:4px solid #B8326F}
+.mode-off .logo-en{color:#5F5B6B}
+.mode-off .switch{background:#F6ECF7}
+.mode-off .switch button{color:#55505F}
+.mode-off .switch button[aria-pressed="true"]{background:#B8326F;color:#fff}
+.mode-off .off-hero{background:linear-gradient(135deg,#FFE3EE 0%,#EFE6FF 55%,#DDF7EE 100%)}
+/* phone: keep the name on one line */
+@media (max-width:600px){.mode-off .off-hero h1{font-size:min(40px,calc((100vw - 60px)/8.6));white-space:nowrap}}
+.mode-off .off-lead,.mode-off .omuted{color:#544D66}
+.mode-off .osec{background:#FFFFFF}
+.mode-off .osec-alt{background:#FFF6FA}
+.mode-off .osec-head span{color:#B8326F !important}
+.mode-off .ocard,.mode-off .tcard,.mode-off .pilgrim-item{background:#fff;border:1px solid #EADFEF}
+.mode-off .ocard p,.mode-off .tcard p,.mode-off .best5,.mode-off .pilgrim-note{color:#544D66}
+.mode-off .ocard-main{border:2px solid #B8326F}
+.mode-off .ocard-main p{color:#2B2440}
+.mode-off .ocard-main p strong{color:#B8326F !important}
+.mode-off .best5 strong,.mode-off .pilgrim-work{color:#2B2440}
+.mode-off .mint-label,.mode-off .pilgrim-place{color:#6B46B8}
+.mode-off .pilgrim-item{border-top:4px solid #6B46B8}
+.mode-off .ochips span{background:#fff;border-color:#C9B4DA;color:#2B2440}
+.mode-off .olinks-list a,.mode-off .ocard a{color:#6B46B8}
+.mode-off .olinks-list a:hover{color:#B8326F}
+.mode-off .off-links a{background:#fff;border-color:#B8326F;color:#B8326F}
+.mode-off .off-links a:hover{background:#B8326F;color:#fff}
+.mode-off .ph-travel,.mode-off .ph-sketch{background:#F6ECF7}
+.mode-off .ph-travel.missing,.mode-off .ph-sketch.missing{border-color:#C9B4DA}
+.mode-off .ph-travel.missing::after,.mode-off .ph-sketch.missing::after,.mode-off .gallery figcaption{color:#544D66}
+.mode-off .site-footer{background:#2B2440;color:#fff}
+.mode-off .bridge-to-on{background:#fff;border-top:1px solid #EADFEF}
