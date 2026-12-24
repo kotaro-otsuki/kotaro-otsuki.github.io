@@ -366,3 +366,33 @@ main.off-only{font-family:'M PLUS Rounded 1c','Noto Sans JP',sans-serif}
 .mode-on .sec-head.light h2::after{background:#fff}
 .mode-on .contact-mail,.mode-on .contact-sns a:hover{color:#9A3412}
 .vision-item{border-color:#F1DDCD;border-top-color:#C2410C}
+
+/* ===== DESIGN A: WHITE BASE (ON mode only) =====
+   White hero, navy text, orange accents, larger body text.
+   Overrides THEME: ORANGE above. */
+.mode-on .card p,.mode-on .pcard p,.mode-on .info,.mode-on .timeline li{font-size:16px;line-height:1.85}
+.mode-on .strength p{font-size:15.5px;line-height:1.85}
+.mode-on .strength-title{margin-bottom:10px}
+.mode-on .strength,.mode-on .strength-fill{background:#fff;color:#1F2937;border:1px solid #E5DDD5;border-top:5px solid #C2410C}
+.mode-on .strength-title{color:#13294B}
+.mode-on .nav{font-size:15px}
+.mode-on .chips span{font-size:14px}
+.mode-on .news-tag{background:#FFF1E6;color:#9A3412}
+
+.mode-on .hero .pill{color:#B23A0A;border-color:#B23A0A}
+.mode-on .hero-role{color:#374151;border-left-color:#C2410C;font-size:16px}
+.mode-on .hero-catch{color:#13294B}
+.mode-on .hero-catch span{color:#C2410C}
+.mode-on .hero h1{color:#13294B}
+.mode-on .hero-kana,.mode-on .hero-en{color:#5B6472}
+.mode-on .hero .btn-outline{background:#C2410C;border-color:#C2410C;color:#fff}
+.mode-on .hero .btn-outline:hover{background:#9A3412;color:#fff}
+
+.mode-on .hero{background:#fff}
+.mode-on .hero-name{border-top-color:#E5DDD5}
+.mode-on .ph-hero{box-shadow:18px 18px 0 #C2410C}
+.mode-on .sec-tint{background:#F8F6F3}
+.hero-strip{background:#C2410C}
+.mode-on .sec-orange{background:#13294B}
+.mode-on .contact-mail,.mode-on .contact-sns a:hover{color:#13294B}
+.mode-on .sec-head.light h2::after{background:#F08A4B}
