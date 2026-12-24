@@ -329,3 +329,40 @@ main.off-only{font-family:'M PLUS Rounded 1c','Noto Sans JP',sans-serif}
 .pcard-wide .ph-card{flex:1 1 280px;aspect-ratio:4/3;min-height:0}
 .pcard-wide .pcard-body{flex:1.3 1 280px}
 @media (max-width:900px){.pcard-wide .ph-card,.pcard-wide .pcard-body{flex-basis:100%}}
+
+/* ===== THEME: ORANGE (ON mode only) =====
+   Main #C2410C, cream #FFF7F0, navy #13294B as the accent.
+   Delete this block to go back to the navy theme. */
+.mode-on .site-header{border-bottom-color:#C2410C}
+.mode-on .switch{background:#FFF1E6}
+.mode-on .switch button[aria-pressed="true"]{background:#C2410C}
+.mode-on .hero{background:#C2410C}
+.mode-on .hero .pill{color:#fff;border-color:#fff}
+.mode-on .hero-role{color:#fff;border-left-color:#fff}
+.mode-on .hero-catch span{color:#FFE9B8}
+.mode-on .hero-name{border-top-color:rgba(255,255,255,.45)}
+.mode-on .hero-kana,.mode-on .hero-en{color:#FFF1E6}
+.mode-on .hero .btn-outline:hover{color:#9A3412}
+.mode-on .hero .btn-primary{background:#13294B}
+.mode-on .hero .btn-primary:hover{background:#0C1A30}
+.mode-on .ph-hero{box-shadow:18px 18px 0 #13294B;background:#9A3412}
+.hero-strip{background:#13294B}
+.mode-on .sec-tint{background:#FFF7F0}
+.mode-on .card,.mode-on .pcard{border-color:#F1DDCD}
+.mode-on .pcard-dark{border-color:#13294B}
+.mode-on .strength{border-color:#C2410C}
+.mode-on .strength-fill{background:#C2410C}
+.mode-on .card h3.accent{color:#C2410C}
+.mode-on .badge{background:#FFF1E6;color:#9A3412}
+.mode-on .badge-fill{background:#C2410C;color:#fff}
+.mode-on .news-list,.mode-on .news-list li,.mode-on .media-list,.mode-on .media-list li{border-color:#EFD9C8}
+.mode-on .news-date,.mode-on .media-date,.mode-on .t-date{color:#C2410C}
+.mode-on .news-tag{background:#C2410C}
+.mode-on .timeline{border-left-color:#C2410C}
+.mode-on .skill{border-top-color:#C2410C}
+.mode-on .chips span{background:#FFF1E6;color:#7C2D12}
+.mode-on .sec-orange{background:#C2410C}
+.mode-on .sec-head.light span,.mode-on .contact-note{color:#FFF1E6}
+.mode-on .sec-head.light h2::after{background:#fff}
+.mode-on .contact-mail,.mode-on .contact-sns a:hover{color:#9A3412}
+.vision-item{border-color:#F1DDCD;border-top-color:#C2410C}
