@@ -1,0 +1,9 @@
+# 内部メモ・ツール設定（公開しない）
+CLAUDE.md
+drafts/
+.claude/
+
+# OSが作るファイル
+Thumbs.db
+desktop.ini
+.DS_Store
