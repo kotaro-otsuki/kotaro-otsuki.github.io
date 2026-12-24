@@ -253,9 +253,11 @@ main.off-only{font-family:'M PLUS Rounded 1c','Noto Sans JP',sans-serif}
 .mode-on .hero-role{color:#E6ECF5;border-left:3px solid #FFB98A;padding-left:12px}
 .mode-on .hero-catch{color:#fff;font-weight:700;font-size:clamp(28px,4.2vw,40px);margin-top:4px}
 .mode-on .hero-catch span{color:#FFB98A}
-.hero-name{margin-top:16px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}
+.hero-name{container-type:inline-size;margin-top:16px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}
 .hero-kana{font-size:15px;letter-spacing:.5em;color:#C9D3E6}
-.mode-on .hero h1{color:#fff;font-weight:900;font-size:clamp(56px,9vw,92px);letter-spacing:.1em;line-height:1.1;margin:4px 0}
+.mode-on .hero h1{color:#fff;font-weight:900;font-size:clamp(56px,9vw,92px);letter-spacing:.1em;line-height:1.1;margin:4px 0;white-space:nowrap}
+/* name-fit: scale to container so the name stays on one line */
+.mode-on .hero h1{font-size:clamp(32px,16cqi,92px)}
 .mode-on .hero-en{color:#AFC0DC;letter-spacing:.3em;margin-top:0}
 .mode-on .btn{border-radius:4px}
 .mode-on .hero .btn-primary{background:#C2410C;color:#fff}
