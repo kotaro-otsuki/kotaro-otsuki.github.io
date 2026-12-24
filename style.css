@@ -443,3 +443,20 @@ body.mode-off{background:#FFFFFF;color:#2B2440}
 .no-gallery #off-sns{background:#FFF6FA}
 .mode-off .ph-travel.missing{display:none}
 .mode-off .tcard:has(.ph-travel.missing){background:linear-gradient(160deg,#E3F8F0 0%,#F3ECFF 100%);display:flex;align-items:center}
+
+/* ===== ALIGN BUTTONS ON/OFF =====
+   Only the button positions match between the modes.
+   Each mode keeps its own colors, fonts, shapes and hero. */
+/* header: menu and ON/OFF switch stay in the same place */
+.mode-on .nav,.mode-off .nav{gap:0 14px;font-size:14px}
+.switch button{padding:0 14px}
+@media (max-width:1199px){.header-inner .nav{order:3;flex-basis:100%}}
+/* hero buttons: same height and spacing as ON */
+.mode-off .jump{gap:12px;margin-top:12px}
+.mode-off .jump a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px}
+.no-gallery .jump a[href="#gallery"]{display:none}
+/* SNS buttons: text on the left, two-column buttons on the right, as in ON */
+.mode-off #off-sns .row{gap:48px}
+.mode-off #off-sns .off-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:start}
+.mode-off #off-sns .off-links a{justify-content:center;text-align:center;padding:6px 12px}
+@media (max-width:640px){.mode-off #off-sns .off-links a{padding:6px;font-size:14px}.mode-off #off-sns .off-links a:first-child{grid-column:1/-1}}
