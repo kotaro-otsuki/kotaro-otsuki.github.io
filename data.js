@@ -35,8 +35,8 @@ const NEWS = [
 const GALLERY = [
 ];
 
-/* お問い合わせ用のメールアドレス（決まったら "" の中に入れてください） */
-const EMAIL = "";   // 例: "kotaro@example.com"
+/* お問い合わせ用のメールアドレス（公開ページに表示されます） */
+const EMAIL = "kotarootsukibiz@gmail.com";
 
 /* ONモード：お問い合わせ欄のSNS */
 const LINKS = [

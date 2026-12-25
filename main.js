@@ -62,7 +62,7 @@
   var cEl = document.getElementById("contact-links");
   if (cEl) {
     var html = "";
-    if (typeof EMAIL !== "undefined" && EMAIL) html += '<a class="contact-mail" href="mailto:' + esc(EMAIL) + '">メールで問い合わせる</a>';
+    if (typeof EMAIL !== "undefined" && EMAIL) html += '<a class="contact-mail" href="mailto:' + esc(EMAIL) + '"><span>メールで問い合わせる</span><span class="contact-addr">' + esc(EMAIL) + '</span></a>';
     var sns = linkButtons(typeof LINKS !== "undefined" ? LINKS : []);
     if (sns) html += '<div class="contact-sns">' + sns + '</div>';
     if (!html) html = '<p class="contact-note">連絡先・SNSは準備中です。</p>';
